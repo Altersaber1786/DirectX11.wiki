@@ -1,4 +1,4 @@
-# The basic principles of 3-Dimensional graphic
+# The goal of 3-Dimensional graphic
 
 3-D Graphic is all about one of our abilities: seeing, how we represent the world on a computer screen to give the eyes the most realistic feeling.
 The eyes give us sight through a beautiful interaction between the light and the retina-- a sensitive 2-D curved plane at the bottom. Such interaction can tell us information about near and far, wide and narrow, tall and short, black and white... 
