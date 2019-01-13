@@ -10,4 +10,4 @@ We do not have real light, real object or real eyes inside the computer, but we 
 We have many methods for graphical projection, but for gaming, there's two majorities: _Orthographic Projection_ and _Perspective Projection_. To represent the 3-D world realistically, we use Perspective Projection.
 
 ### Perspective Projection.
-For complete information about perspective projection, visit the [wikipedia](https://en.wikipedia.org/wiki/Perspective_(graphical)).
+For complete information about perspective projection, visit the [wikipedia.org](https://en.wikipedia.org/wiki/Perspective_(graphical)).
