@@ -11,4 +11,4 @@ We have many methods for graphical projection, but for gaming, there's two major
 
 ### Perspective Projection.
 For complete information, visit the web page [wikipedia.org](https://en.wikipedia.org/wiki/Perspective_(graphical)).\
-In short, we can think about what can we see through a window. Then we draw a picture of what we saw onto it in a way that makes it looks exactly like when we see through it. The window then take the job of our computer screen.
+In short, we can think about what can we see through a window. Then we draw a picture of what we saw onto it in a way that makes it looks exactly like when we see through it. In direct-X 11, that window is called the _Viewport_.
