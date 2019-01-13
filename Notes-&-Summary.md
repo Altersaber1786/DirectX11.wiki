@@ -1,6 +1,6 @@
 # The goal of 3-Dimensional graphic
 
-3-D Graphic is all about one of our abilities: seeing, how we represent the world on a computer screen to give the eyes the most realistic feeling.\
+\t3-D Graphic is all about one of our abilities: seeing, how we represent the world on a computer screen to give the eyes the most realistic feeling.\
 The eyes give us sight through a beautiful interaction between the light and the retina-- a sensitive 2-D curved plane at the bottom. Such interaction can tell us information about near and far, wide and narrow, tall and short, black and white... \
 So how come a 2-D plane can represent that much information about 3-D world? All thank to a protocol: projection. And it's exactly how we will represent 3-D object on a computer screen.\
 ## Representing the 3-D World on a 2-D plane.\
