@@ -1,0 +1,1 @@
+The Obj file reader has capacity of 4 vertices face
