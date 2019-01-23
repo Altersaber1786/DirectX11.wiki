@@ -20,4 +20,5 @@
 
 - Each Draw call:
 -> from object send world matrix to pipeline
--> from camera 
+-> from camera send view matrix to pipeline
+-> from renderer send projection matrix to pipeline
