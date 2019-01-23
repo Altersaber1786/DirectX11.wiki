@@ -16,7 +16,7 @@
 
 - Updating:
 -> Update position of Camera & Game Objects
--> Position is updated constanly, 
+-> Position is updated constantly, 
 
 - Each Draw call:
 -> from object send world matrix to pipeline
